@@ -1,0 +1,601 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+.b1{
+    width:100%;
+    height: 80px;
+    display: flex;
+    gap: 50px;
+    color: white;
+    box-shadow: 5px 5px 5px 5px gray;
+    position: sticky , absolute;
+    top: 0;
+}
+.b2 > ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+   padding-left: 100px;
+   font-size: 30px;
+   position: relative;
+   padding-left: 300px;
+   top: 15px;
+   
+}
+
+.hi1{
+    font-size: 30px;
+    color: skyblue;
+    margin-left: 20px;
+    font-weight: 400px;
+    position: relative;
+    top: 15px;
+}
+.click{
+    width: 150px;
+    border-radius: 30px;
+    height: 50px;
+   background-color: orange;
+   margin-left: 300px;
+   font-size: 20px;
+   color: white;
+   position: relative;
+   top: 15px;
+}
+
+.b3 > .p2{
+   color: red;
+   font-size:20px ;
+   margin-top: 100px;
+   margin-left: 50px;
+}
+.b3> h1{
+    font-size: 70px;
+    margin-left: 50px;
+}
+.color{
+    color: orange;
+}
+hr{
+    color: gray;
+    width: 100%;
+}
+.b4{
+    font-size: 20px;
+    margin-bottom: 400px;
+    margin-left: 50px;
+    margin-top: 30px;
+    position: relative;
+}
+.class1 {
+    color: red;
+    font-weight: bold;
+}
+.box1{
+    display: flex;
+    gap: 10px;
+    position: relative;
+    margin-top: 50px;
+    bottom: 60px;
+    right: 30px;
+}
+.click1{
+    width: 200px;
+    border-radius: 30px;
+    height: 50px;
+   background-color: black;
+   margin-left: 30px;
+   font-size: 20px;
+   color: white;
+   margin-top: 50px;
+   position:relative;
+}
+.click2{
+    width: 200px;
+    border-radius: 30px;
+    height: 50px;
+   background-color: white;
+   margin-left: 30px;
+   font-size: 20px;
+   color: black;
+   margin-top: 50px;
+   position:relative;
+}
+.box2{
+    width: 30%;
+    bottom: 80px;
+    position: relative;
+}
+.box3{
+    display: flex;
+    gap: 20px;
+    left: 30px;
+    position: relative;
+    bottom: 80px;
+}
+ .photo1{
+    width: 400px;
+    height:400px;
+    left: 900px;
+    position:relative;
+    margin: 50px;
+    bottom: 970px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 5px 5px black;
+}
+.click3{
+    width: 170px;
+    border-radius: 30px;
+    height: 50px;
+   background-color: orange;
+   font-size: 20px;
+   color: white;
+   position: absolute;
+   bottom: 270px;
+   left: 950px;
+}
+.color1{
+    color: gray;
+    width: 100%;
+}
+.box5{
+    bottom: 600px;
+    position: relative;
+    left: 30px;
+}
+.box{
+    color: orangered;
+    font-size: 20px;
+}
+.box4{
+    font-size: 50px;
+    top: 10px;
+}
+.contain{
+    display: flex;
+    gap: 70px;
+    position: relative;
+    top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.contain1{
+    background-color: white;
+    border: 1px gray solid;
+    border-radius: 30px;
+    height: 350px;
+    width: 370px;
+    padding: 30px;
+    
+}
+.fa-object-group{
+    color: orange;
+    font-size: 25px;
+}
+.font2{
+    top: 15px;
+    position: relative;
+}
+.font3{
+    font-size: 20px;
+    position: relative;
+    top: 20px;
+}
+.fa-code{
+    color: orange;
+    font-size: 25px;
+}
+.contain2{
+    background-color: black;
+    border: 1px black solid;
+    border-radius: 30px;
+    height: 350px;
+    width: 370px;
+    padding: 30px;
+}
+.font4{
+    color: white;
+    top: 15px;
+    position: relative;
+}
+.font5{
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 20px;
+}
+.fa-chart-pie{
+    color: orange;
+    font-size: 25px;
+}
+.card{
+    margin-left: 30px;
+    position: relative;
+    bottom: 300px;
+    display: block;
+}
+.card1{
+    font-size: 20px;
+    color: orangered;
+}
+.card2{
+    font-size: 50px;
+    position: relative;
+    top: 10px;
+}
+.card3{
+    background-color: whitesmoke;
+    border: 1px gray solid;
+    border-radius: 50px;
+    height: 1000px;
+    width: 600px;
+    position: relative;
+    top: 50px;
+
+    
+}
+.photo2{
+    width: 100%;
+    height: 350px;
+    border-radius: 30px 30px 0px 0px;
+    
+}
+.button1{
+    display: flex;
+    gap: 5px;
+    color: gray;
+}
+.button{
+    border: 1px gray solid;
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 2px;
+    position: relative;
+    top: 10px;
+    left: 15px;
+}
+.card4{
+    font-size: 35px;
+    position: relative;
+    left: 15px;
+    font-weight: bold;
+}
+.card5{
+    font-size: 20px;
+    color: gray;
+    position: relative;
+    left: 15px;
+    right: 15px;
+    bottom: 10px;
+}
+.p3{
+    position: relative;
+    left: 15px;
+}
+.card6{
+    background-color: whitesmoke;
+    border: 1px gray solid;
+    border-radius: 50px;
+    height: 500px;
+    width: 550px;
+    position: absolute;
+    left: 650px;
+    bottom: 460px;
+    
+}
+.photo3{   
+    width:550px ;
+    height: 200px;
+    border-radius: 30px 30px 0px 0px;
+}
+.button2{
+    display: flex;
+    gap: 5px;
+    color: gray;
+}
+.button3{
+     border: 1px gray solid;
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 2px;
+    position: relative;
+    top: 10px;
+    left: 15px;
+}
+.card8{
+     font-size: 35px;
+    position: relative;
+    left: 15px;
+    font-weight: bold;
+    top: 10px;
+}
+.card7{
+    padding: 15px;
+    font-size: 25px;
+    color: gray;
+}
+.card9{
+    background-color: whitesmoke;
+    border: 1px gray solid;
+    border-radius: 50px;
+    height: 500px;
+    width: 550px;
+    position: absolute;
+    left: 650px;
+    top: 630px;
+}
+.photo4{
+    width:550px ;
+    height: 200px;
+    border-radius: 30px 30px 0px 0px;
+}
+.button4{
+     display: flex;
+    gap: 5px;
+    color: gray;
+}
+.card10{
+     font-size: 35px;
+    position: relative;
+    left: 15px;
+    font-weight: bold;
+    top: 10px;
+}
+.card11{
+    padding: 15px;
+    font-size: 25px;
+    color: gray;
+}
+.photo5s{
+    width: 350px;
+    height: 350px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 5px 5px black;
+    position: relative;
+    left: 300px;
+    bottom: 100px;
+}
+.p4{
+    color: orange;
+    position: relative;
+    font-size: 25px;
+    left: 800px;
+    bottom: 500px;
+}
+.p5{
+    position: relative;
+    font-size: 50px;
+    left: 800px;
+    bottom: 500px;
+    font-weight: bold;
+}
+.p6{
+    position: relative;
+    font-size: 20px;
+    left: 800px;
+    bottom:500px ;
+    color: gray;
+}
+.buttonss{
+    width: 100%;
+    position: relative;
+    left: 850px;
+    bottom: 480px;
+    gap: 15px;
+}
+.buttonss > :first-child{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.buttons{
+    border: 1px gray solid;
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 2px;
+    position: relative;
+    background-color: whitesmoke;
+}
+.p7{
+    position: relative;
+    color: orange;
+    left: 270px;
+    font-size: 20px;
+}
+.p8{
+    font-size: 40px;
+    font-weight: bold;
+    position: relative;
+    left: 270px;
+}
+.cards{
+    position: relative;
+    bottom: 100px;
+}
+.cards1{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.boxs{
+    border: 1px gray solid;
+    border-radius: 30px;
+    background-color: whitesmoke;
+    width: 400px;
+    height: 250px;
+    padding: 8px;
+}
+.fa-star{
+    color: gold;
+}
+.box1s{
+    background-color: black;
+    border: 1px gray solid;
+    border-radius: 30px;
+    width: 400px;
+    height: 250px;
+    padding: 8px;
+}
+.ps{
+    color:white;
+    position: relative;
+    top: 10px;
+    
+}
+.ps1{
+    position: relative;
+    color: orange;
+    left: 270px;
+    top: 100px;
+}
+.ps2{
+    position: relative;
+   font-weight: bold;
+    left: 270px;
+    top: 120px;
+    font-size: 40px;
+}
+.cards2{
+    height: 1000px;
+    display: flex;
+    gap: 10px;
+}
+.cards3{
+    background-color: whitesmoke;
+    width: 350px;
+    height: 450px;
+    position: relative;
+    left: 270px;
+    top: 200px;
+    border-radius: 30px;
+}
+.cards3 > .photo6s{
+    width: 350px;
+    height: 170px;
+    position: relative;
+    border: 1px gray solid;
+    border-radius: 30px 30px 0px 0px;
+}
+.clickss{
+    border-radius: 50px;
+    padding: 3px;
+    color: orange;
+    border: orange 1px solid;
+    padding: 10px;
+}
+.h4s{
+    color: gray;
+    padding: 10px;
+}
+.h2s{
+    padding: 10px;
+}
+.h4s1{
+    padding: 10px;
+    color: gray;
+}
+.border{
+    position: relative;
+    top: 200px;
+    border-radius: 30px;
+    background-color: black;
+    width: 1200px;
+    height: 600px;
+    left: 270px;
+}
+.h4ss{
+    color: orangered;
+    position: relative;
+    left: 50px;
+    top: 70px;
+}
+.h1ss{
+    color: white;
+    position: relative;
+    top: 80px;
+    left: 50px;
+    font-size: 50px;
+}
+.h4ss1{
+    color: gray;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.icon{
+    color: red;
+    font-size: 30px;
+    position: relative;
+    left: 50px;
+    top: 120px;
+    
+}
+.contact-form{
+    left: 600px;
+    position: relative;
+    bottom: 300px;
+}
+.row{
+    display: flex;
+    gap: 70px;
+}
+label{
+    color: white;
+    position: relative;
+    bottom: 20px;
+}
+.input-box{
+    width: 200px;
+    height: 30%;
+    position: relative;
+}
+.input-box >input{
+    background-color :white;
+    border: none;
+    border-radius: 30px;
+    width: 250px;
+    height: 50px;
+}
+.input-box1 >.input1{
+    background-color :white;
+    border: none;
+    border-radius: 30px;
+    width: 500px;
+    height: 50px;
+}
+.input-box2 > .input2{
+    background-color :white;
+    border: none;
+    border-radius: 30px;
+    width: 500px;
+    height: 150px;
+}
+.submit{
+    width: 500px;
+    color: orange;
+    background-color: orange;
+    height: 50px;
+    border: none;
+    border-radius: 30px;
+}
+.fonts{
+    font-size: 20px;
+    color: white;
+    position: relative;
+    left: 10px;
+}
+ .fa-moon{
+    color: black;
+    background-color: whitesmoke;
+    font-size: 30px;
+    border-color: gray;
+    border-radius: 50px;
+    position: relative;
+    left: 280px;
+    top: 20px;
+ }   
+span{
+    color: white;
+}
